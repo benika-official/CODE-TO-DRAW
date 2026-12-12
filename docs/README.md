@@ -14,3 +14,23 @@ it's so cool i know 😎
 
 and i will start from simple pics to complex ones with over time.
 
+
+___________________________
+
+# Edit 1:
+## This project is currently in it's stage 1 where it can only process very easy drawings or images in .jpg format only
+
+## If you're going to try this fun project "CODE-TO-DRAW" u need to follow this steps:
+1. copy or fork this repo and then, clone it.
+2. if u have ur "stage 1" image upload it in FILE: "images" via GitHub. 
+3. run this code:
+      <python app/<format file name with> "images/input/your image or copy any file name from image folder">
+
+    for example:  
+      python app/turtle_draw.py "images/input/your-image.png"
+   
+   
+   
+
+
+
