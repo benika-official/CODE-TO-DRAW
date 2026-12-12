@@ -29,7 +29,7 @@ ___________________________
 
     for example:  
 
-        python app/turtle_draw.py "images/input/your-image.png"
+         python app/turtle_draw.py "images/cdc-3rd.jpg"    
    
    
    
