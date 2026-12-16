@@ -25,7 +25,7 @@ ___________________________
 2. if u have ur "stage 1" image upload it in FILE: "images" via GitHub. 
 3. run this code:
 
-       <python app/<format file name with> "images/input/your image or copy any file name from image folder">
+       <python app/<format file name with> "images/ur-image.jpg">
 
     for example:  
 
